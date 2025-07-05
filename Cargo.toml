@@ -17,8 +17,7 @@ shuttle-shared-db = { version = "0.52.0", features = ["postgres", "sqlx"] }
 sqlx = { version = "0.8", features = ["runtime-tokio-native-tls", "postgres", "bigdecimal", "chrono"] }
 tracing = "0.1.37"
 linked-hash-map = { version = "0.5.6", features = ["serde_impl"] }
-reqwest = "0.11.20"
-scraper = "0.17.1"
+reqwest = { version = "0.11.20", features = ["json"] }
 num-traits = "0.2"
 num-derive = "0.4"
 rand = "0.8.5"
@@ -26,4 +25,6 @@ multimap = "0.10.0"
 thiserror = "1.0.58"
 tower-http = { version = "0.6.2", features = ["fs"] }
 futures = "0.3.31"
+regex = "1.11.1"
+html-escape = "0.2.13"
 
