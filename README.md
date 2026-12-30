@@ -25,7 +25,7 @@ Please `/report` every typo you encounter while using this bot!
 If you want to view known issues, please join the official server [here](https://discord.gg/3GxAVEa5Tk)
 
 You can also contribute to this project by:
-- [Forking](https://github.com/DatAsianBoi123/terraria-guide-bot/fork) it
-- Creating an [issue](https://github.com/DatAsianBoi123/terraria-guide-bot/issues/new)
-- Creating a [pull request](https://github.com/DatAsianBoi123/terraria-guide-bot/compare)
+- [Forking](https://github.com/zachrs/terraria-guide-bot/fork) it
+- Creating an [issue](https://github.com/zachrs/terraria-guide-bot/issues/new)
+- Creating a [pull request](https://github.com/zachrs/terraria-guide-bot/compare)
 
